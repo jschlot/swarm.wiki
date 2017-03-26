@@ -2,42 +2,72 @@
 
 ## Alignments
 
-Story progress and optional sets of text (or decisions) that are presented to the player are governed by the alignment system. 
+Story progress and optional sets of text (or decisions) that are presented to the player are governed by the alignment system.  A player is always reduced down to a single `champion alignment`. (e.g. A character is `good` or `evil`).
 
-### 1. Alignments are individual variables
+### Alignments are individual variables
 
-There are no inherent connections between alignments. For example, `good` and `evil` alignments are not mutually exclusive.
+There are no inherent connections between the different `alignment` options. For example, `good` and `evil` alignments are not mutually exclusive. It's recommended to stick with a low set of alignments so your choices can easily aggregate a `champion alignment`.
 
-### 2. Alignments increment over time
+**Defaults**
 
-As players make choices in the story, a `choice` will not only increment the count of choices made by alignment, but also an overall score will be computed based on a choice `weight` added to the alignment score. 
+The default alignments are holdovers from Dungeon and Dragons: 
 
-### 3. A player always reduces down to a single "overall alignment"
+* `Good`
+* `Evil`
+* `Lawful`
+* `Chaotic`
+* `Neutral`
 
-A player is always assigned an alignment which is the alignment with the highest overall score. In the event of a tie, the last altered alignment will win.
+### Alignments increment over time
 
-### 4. Chapters can be forked by overall alignment
+As players make choices in the story, a `choice` will be assigned an `alignment` and a `weight`. Making this `choice` will increment the count of choices made by `alignment`, and an `alignment score` will be computed based on a choice `weight` added to the `alignment score`. 
 
-Chapter text can vary based on overall alignment. When a `body` is evaluated for display, we check first if there is a specified match for overall alignment, and display that when present; otherwise, we display the default.
+**Overall Calculation by Alignment (pseudocode)**
+
+`alignment previous score` + `choice weight` = `new alignment score`
+
+### A player always reduces down to a single `champion alignment`
+
+A player is always assigned an `alignment` which is the alignment with the highest `overall score`. In the event of a tie, the last altered alignment will win.
+
+### Chapters can be forked by `champion alignment`
+
+Chapter text can vary based on `champion alignment`. When a `body` is evaluated for display, we check first if there is a specified match for `champion alignment`, and display that when present; otherwise, we display the default.
 
 ## Story Structure
 
-### 1. Stories are structured as an array of episodes
+### Stories are structured as an array of episodes
 
-Every story has an index.js that contains some story metadata, as well as a list of episodes, which are references to individual story files contained in the same directory.
+Every story has an index.js that contains some story metadata, as well as an `episode` list, which are references to individual `episode` files contained in the same directory. Every episode has a `start` chapter.
 
-### 2. Each episode has a linked list set of chapters
+### Each episode has a `chapter` dictionary
 
-Every episode has a file that contains episode metadata, as well as a dictionary of chapters.
+Every episode has a file that contains a dictionary of chapters. These chapters are referenced by `id`. 
 
-### 3. Each chapter has a story text and at least one option
+### Each chapter has a story text and at least one option
 
-Every chapter has metadata, a body of text (which one is presented is based on overall alignment), and a array of options.
+Every chapter has metadata, a body of text and an array of options.
 
-### 4. Each option can set weighted alignment scores, and can choose which chapter is next
+**Text Body**
 
-Every option has a it's metadata, text for the option button, an alignment this affects, a weight for it's impact of effect, and a route to the next chapter.
+Text bodies are forked by either matching a player's overall alignment, or displaying `default`.
 
-### 5. If there are no more chapters, then we proceed to the story screen
+**Options**
 
-There is at least one chapter that has no options in a story that you want to end. When that happens, the paging system will present a "back to home" style link that takes you back to the episode list.
+Unless this is the end chapter, a chapter must have at least one option. 
+
+### Each option has the ability to updated a weighted `alignment score`
+
+Every option has an `alignment` and a `weight` for it's impact of effect.
+
+### Each option has the ability to set which chapter is next
+
+Every option has a route to the next chapter. When you make this choice, it sends you to a new chapter, and will continue to do so, until the player lands on chapter that has no options.
+
+### If there are no options in a chapter, then it's considered an `episode end`.
+
+If there are no options in a chapter, a `back to home` link is presented, which takes the player to the episode select screen.
+
+### If there are no `episode end` chapters
+
+If you set up an infinite loop, we'll let you.
