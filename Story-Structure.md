@@ -1,5 +1,14 @@
 ## Story Structure
 
+### Stories contains metadata
+
+Story metadata includes:
+
+* `title` - shows up in the `episode selection screen`, as well as the `choose a story screen` (TBD)
+* `keywords` - used for search matching
+* `description` - shows up under the title on the `episode selection screen`
+* `backgroundVideo` - what to display for the background video (may be overridden at the episode or chapter level - TBD)
+
 ### Stories are structured as an array of episodes
 
 Every `story` has an `index.js` that contains some story `metadata`, as well as an `episode` list, which are references to individual `episode` files contained in the same directory. Every `episode` has a `start` chapter.
