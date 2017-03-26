@@ -12,6 +12,7 @@ As the `player` progresses through the `story`, they are cast into their overall
 
 * [Alignments](Alignments)
 * [Story Structure](Story-Structure)
+* [Gameview UI](Gameview-Ui)
 
 ## Influences
 * [Myers-Briggs Type Indicator - Wikipedia](https://en.wikipedia.org/wiki/Myers%E2%80%93Briggs_Type_Indicator)
