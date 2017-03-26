@@ -1,4 +1,4 @@
-## Structure
+## Swarm Gameview
 
 To achieve a simple, clean UI that engages the user, but keeps focus on the story, a minimal UI was created, inspired, in part, by the Apple iOS font. The soundscape and video background are meant to be ambient, blurry, and muted.
 
