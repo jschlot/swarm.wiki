@@ -81,6 +81,6 @@ Every `option` has a route to the next `chapter`. When you choose this `option`,
 
 If there is no `option` list in a `chapter`, a `back to home` link is presented, which takes the `player` to the `episode select screen`.
 
-### If there are no `episode end` chapters
+### If there are no episode ending chapters
 
 If you set up an infinite loop, we'll let you.
