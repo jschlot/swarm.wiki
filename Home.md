@@ -16,7 +16,7 @@ As the `player` progresses through the `story`, they are cast into their overall
 
 **Core Concepts**
 
-* [Alignments](/jschlot/swarm/wiki/Alignments)
+* [Alignments](Alignments)
 * Story Structure
 
 ## Story Structure
