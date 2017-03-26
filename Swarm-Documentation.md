@@ -50,15 +50,15 @@ Every `story` has an `index.js` that contains some story `metadata`, as well as 
 
 Every `episode` has a file that contains a `chapter` dictionary.  
 
-### Each chapter has a story text and at least one option
+### Each chapter has a body of text and at least one option
 
 Every `chapter` has metadata, a `body` of text and an `option` array.
 
-**Text Body**
+**Body**
 
 The text `body` is forked by either matching a player's `champion alignment`, or displaying `default`.
 
-**Options**
+**Option Array**
 
 Unless this is the end `chapter`, a `chapter` must have at least one `option`. 
 
