@@ -12,15 +12,15 @@ Swarm is a game based on personality quizzes, telltale games (especially The Wal
 
 Swarm works by presenting a `player` with a `story` that contains an `episode` list. Each `episode` has many "choose your own" style `chapter` objects. Each `choice` sets `alignment` scores and sends you to another location in the `chapter`. 
 
-As the `player` progresses through the `story`, they are cast into their overall `champion alignment`. Additional gameplay is then dictated based on alterations based on this `champion alignment`.
+As the `player` progresses through the `story`, they are cast into their overall `player alignment`. Additional gameplay is then dictated based on alterations based on this `player alignment`.
 
 ## Alignments
 
-The `story` presents prose and asks the `player` to make decisions; each `option` in a set of decisions rate a weighted `alignment` score. When a player chooses an `option`, the associated `alignment score` is updated. A player is always reduced down to a single `champion alignment`. (e.g. A character is `good` or `evil`).
+The `story` presents prose and asks the `player` to make decisions; each `option` in a set of decisions rate a weighted `alignment` score. When a player chooses an `option`, the associated `alignment score` is updated. A player is always reduced down to a single `player alignment`. (e.g. A character is `good` or `evil`).
 
 ### Alignments are individual variables
 
-There are no inherent connections between the different `alignment` options. For example, `good` and `evil` alignments are not mutually exclusive. It's recommended to stick with a low set of alignments so your choices can easily aggregate a `champion alignment`.
+There are no inherent connections between the different `alignment` options. For example, `good` and `evil` alignments are not mutually exclusive. It's recommended to stick with a low set of alignments so your choices can easily aggregate a `player alignment`.
 
 **Defaults**
 
@@ -40,13 +40,13 @@ When a `player` makes choices in the `story`, a `choice` will be assigned an `al
 
 `alignment previous score` + `choice weight` = `new alignment score`
 
-### A player always reduces down to a single champion alignment
+### A player always reduces down to a single player alignment
 
 A `player` is always assigned an `alignment` which is the `alignment` with the highest `overall score`. In the event of a tie, the last altered alignment will win.
 
-### Chapters can be forked by champion alignment
+### Chapters can be forked by player alignment
 
-The `body` text can vary based on `champion alignment`. When a `body` is evaluated for display, we check first if there is a specified match for `champion alignment`, and display that when present; otherwise, we display the default.
+The `body` text can vary based on `player alignment`. When a `body` is evaluated for display, we check first if there is a specified match for `player alignment`, and display that when present; otherwise, we display the default.
 
 ## Story Structure
 
@@ -64,7 +64,7 @@ Every `chapter` has metadata, a `body` of text and an `option` array.
 
 **Body**
 
-The text `body` is forked by either matching a player's `champion alignment`, or displaying `default`.
+The text `body` is forked by either matching a player's `player alignment`, or displaying `default`.
 
 **Option Array**
 
