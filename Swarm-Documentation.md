@@ -1,6 +1,12 @@
 # Welcome to the swarm wiki!
 
-Swarm is a game based on buzzfeed style quizzes, telltale games, the old choose your own adventures series of books, and 1980s pop culture. 
+Swarm is a game based on personality quizzes, telltale games (especially The Walking Dead, Game of Thrones, and Batman games), the old choose your own adventures series of books, and 1980s pop culture.
+
+## Influences
+* [Choose Your Own Adventures - Wikipedia](https://en.wikipedia.org/wiki/Choose_Your_Own_Adventure) 
+* [Telltale Games - Wikipedia](https://en.wikipedia.org/wiki/Telltale_Games)
+
+## Swarm Gameplay
 
 Swarm works by presenting a `player` with a `story` that contains an `episode` list. Each `episode` has many "choose your own" style `chapter` objects. Each `choice` sets `alignment` scores and sends you to another location in the `chapter`. 
 
@@ -8,7 +14,7 @@ As the `player` progresses through the `story`, they are cast into their overall
 
 ## Alignments
 
-Story progress and optional sets of text (or decisions) that are presented to the player are governed by the alignment system.  A player is always reduced down to a single `champion alignment`. (e.g. A character is `good` or `evil`).
+The `story` presents prose and asks the player to make decisions; each `option` in a set of decisions rate a weighted `alignment` score. When a player chooses an `option`, the associated `alignment score` is updated. A player is always reduced down to a single `champion alignment`. (e.g. A character is `good` or `evil`).
 
 ### Alignments are individual variables
 
