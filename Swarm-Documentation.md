@@ -3,6 +3,7 @@
 Swarm is a game based on personality quizzes, telltale games (especially The Walking Dead, Game of Thrones, and Batman games), the old choose your own adventures series of books, and 1980s pop culture.
 
 ## Influences
+* [Myers-Briggs Type Indicator - Wikipedia](https://en.wikipedia.org/wiki/Myers%E2%80%93Briggs_Type_Indicator)
 * [Choose Your Own Adventures - Wikipedia](https://en.wikipedia.org/wiki/Choose_Your_Own_Adventure) 
 * [Telltale Games - Wikipedia](https://en.wikipedia.org/wiki/Telltale_Games)
 
