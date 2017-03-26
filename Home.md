@@ -14,7 +14,7 @@ Swarm works by presenting a `player` with a `story` that contains an `episode` l
 
 As the `player` progresses through the `story`, they are cast into their overall `player alignment`. Additional gameplay is then dictated based on alterations based on this `player alignment`.
 
-**Core Concepts**
+##Core Concepts
 
 * [Alignments](Alignments)
-* Story Structure
+* [Story Structure](Story-Structure)
