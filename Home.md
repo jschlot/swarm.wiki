@@ -10,7 +10,7 @@ There are no inherent connections between the different `alignment` options. For
 
 **Defaults**
 
-The default alignments are holdovers from Dungeon and Dragons: 
+The default `alignment` list is a holdover from Dungeon and Dragons: 
 
 * `Good`
 * `Evil`
@@ -20,53 +20,53 @@ The default alignments are holdovers from Dungeon and Dragons:
 
 ### Alignments increment over time
 
-As players make choices in the story, a `choice` will be assigned an `alignment` and a `weight`. Making this `choice` will increment the count of choices made by `alignment`, and an `alignment score` will be computed based on a choice `weight` added to the `alignment score`. 
+When a `player` makes choices in the `story`, a `choice` will be assigned an `alignment` and a `weight`. Making this `choice` will increment the count of choices made by `alignment`, and an `alignment score` will be computed based on a choice `weight` added to the `alignment score`. 
 
 **Overall Calculation by Alignment (pseudocode)**
 
 `alignment previous score` + `choice weight` = `new alignment score`
 
-### A player always reduces down to a single `champion alignment`
+### A player always reduces down to a single champion alignment
 
-A player is always assigned an `alignment` which is the alignment with the highest `overall score`. In the event of a tie, the last altered alignment will win.
+A `player` is always assigned an `alignment` which is the `alignment` with the highest `overall score`. In the event of a tie, the last altered alignment will win.
 
-### Chapters can be forked by `champion alignment`
+### Chapters can be forked by champion alignment
 
-Chapter text can vary based on `champion alignment`. When a `body` is evaluated for display, we check first if there is a specified match for `champion alignment`, and display that when present; otherwise, we display the default.
+The `body` text can vary based on `champion alignment`. When a `body` is evaluated for display, we check first if there is a specified match for `champion alignment`, and display that when present; otherwise, we display the default.
 
 ## Story Structure
 
 ### Stories are structured as an array of episodes
 
-Every story has an index.js that contains some story metadata, as well as an `episode` list, which are references to individual `episode` files contained in the same directory. Every episode has a `start` chapter.
+Every `story` has an `index.js` that contains some story `metadata`, as well as an `episode` list, which are references to individual `episode` files contained in the same directory. Every `episode` has a `start` chapter.
 
-### Each episode has a `chapter` dictionary
+### Each episode has a chapter dictionary
 
-Every episode has a file that contains a dictionary of chapters. These chapters are referenced by `id`. 
+Every `episode` has a file that contains a `chapter` dictionary.  
 
 ### Each chapter has a story text and at least one option
 
-Every chapter has metadata, a body of text and an array of options.
+Every `chapter` has metadata, a `body` of text and an `option` array.
 
 **Text Body**
 
-Text bodies are forked by either matching a player's overall alignment, or displaying `default`.
+The text `body` is forked by either matching a player's `champion alignment`, or displaying `default`.
 
 **Options**
 
-Unless this is the end chapter, a chapter must have at least one option. 
+Unless this is the end `chapter`, a `chapter` must have at least one `option`. 
 
-### Each option has the ability to updated a weighted `alignment score`
+### Each option has the ability to updated a weighted alignment score
 
-Every option has an `alignment` and a `weight` for it's impact of effect.
+Every `option` has an `alignment` and a `weight` for it's impact of effect.
 
 ### Each option has the ability to set which chapter is next
 
-Every option has a route to the next chapter. When you make this choice, it sends you to a new chapter, and will continue to do so, until the player lands on chapter that has no options.
+Every `option` has a route to the next `chapter`. When you choose this `option`, it sends you to a next `chapter`, and will continue to do so, until the player lands on `chapter` that has no `option` list.
 
-### If there are no options in a chapter, then it's considered an `episode end`.
+### If there are no options in a chapter, then it's considered the end of the episode.
 
-If there are no options in a chapter, a `back to home` link is presented, which takes the player to the episode select screen.
+If there is no `option` list in a `chapter`, a `back to home` link is presented, which takes the `player` to the `episode select screen`.
 
 ### If there are no `episode end` chapters
 
