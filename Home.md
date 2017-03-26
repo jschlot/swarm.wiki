@@ -6,6 +6,7 @@ Swarm is a game based on personality quizzes, telltale games (especially The Wal
 * [Myers-Briggs Type Indicator - Wikipedia](https://en.wikipedia.org/wiki/Myers%E2%80%93Briggs_Type_Indicator)
 * [Choose Your Own Adventures - Wikipedia](https://en.wikipedia.org/wiki/Choose_Your_Own_Adventure) 
 * [Telltale Games - Wikipedia](https://en.wikipedia.org/wiki/Telltale_Games)
+* [Dungeon &amp; Dragons Alignment - Wikipedia](https://en.wikipedia.org/wiki/Alignment_(Dungeons_%26_Dragons))
 
 ## Swarm Gameplay
 
