@@ -14,6 +14,11 @@ Swarm works by presenting a `player` with a `story` that contains an `episode` l
 
 As the `player` progresses through the `story`, they are cast into their overall `player alignment`. Additional gameplay is then dictated based on alterations based on this `player alignment`.
 
+**Core Concepts**
+
+* Alignments
+* Story Structure
+
 ## Alignments
 
 The `story` presents prose and asks the `player` to make decisions; each `option` in a set of decisions rate a weighted `alignment` score. When a player chooses an `option`, the associated `alignment score` is updated. A player is always reduced down to a single `player alignment`. (e.g. A character is `good` or `evil`).
