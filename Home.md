@@ -15,7 +15,7 @@ As the `player` progresses through the `story`, they are cast into their overall
 
 ## Alignments
 
-The `story` presents prose and asks the player to make decisions; each `option` in a set of decisions rate a weighted `alignment` score. When a player chooses an `option`, the associated `alignment score` is updated. A player is always reduced down to a single `champion alignment`. (e.g. A character is `good` or `evil`).
+The `story` presents prose and asks the `player` to make decisions; each `option` in a set of decisions rate a weighted `alignment` score. When a player chooses an `option`, the associated `alignment score` is updated. A player is always reduced down to a single `champion alignment`. (e.g. A character is `good` or `evil`).
 
 ### Alignments are individual variables
 
