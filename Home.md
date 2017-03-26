@@ -1,5 +1,26 @@
 # Welcome to the swarm wiki!
 
+## Alignments
+
+Story progress and optional sets of text (or decisions) that are presented to the player are governed by the alignment system. 
+
+### 1. Alignments are individual variables
+
+There are no inherent connections between alignments. For example, `good` and `evil` alignments are not mutually exclusive.
+
+### 2. Alignments increment over time
+
+As players make choices in the story, a `choice` will not only increment the count of choices made by alignment, but also an overall score will be computed based on a choice `weight` added to the alignment score. 
+
+### 3. A player always reduces down to a single "overall alignment"
+
+A player is always assigned an alignment which is the alignment with the highest overall score. In the event of a tie, the last altered alignment will win.
+
+
+### 4. Chapters can be forked by overall alignment
+
+Chapter text can vary based on overall alignment. When a `body` is evaluated for display, we check first if there is a specified match for overall alignment, and display that when present; otherwise, we display the default.
+
 ## Story Structure
 
 ### 1. Stories are structured as an array of episodes
