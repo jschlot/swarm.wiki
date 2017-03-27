@@ -7,7 +7,7 @@ Story metadata includes:
 * `title` - shows up in the `episode selection screen`, as well as the `choose a story screen` (TBD)
 * `keywords` - used for search matching
 * `description` - shows up under the title on the `episode selection screen`
-* `backgroundVideo` - what to display for the background video (may be overridden at the episode or chapter level - TBD)
+
 
 ### Stories are structured as an array of episodes
 
