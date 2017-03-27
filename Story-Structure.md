@@ -11,7 +11,7 @@ Story metadata includes:
 
 ### Stories are structured as an array of episodes
 
-Every `story` has an `index.js` that contains some story `metadata`, as well as an `episode` list, which are references to individual `episode` files contained in the same directory. Every `episode` has a `start` chapter.
+Every `story` is installed inside of the `stories` folder in `index.js` that contains some story `metadata`, as well as an `episode` list, which are references to individual `episode` files contained in the same directory. Every `episode` has a `start` chapter.
 
 ### Each episode has a chapter dictionary
 
