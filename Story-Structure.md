@@ -33,7 +33,7 @@ Unless this is the end `chapter`, a `chapter` must have at least one `option`.
 
 Every `option` has an `alignment` and a `weight` for it's impact of effect.
 
-### Each option has the ability to set a `toggle` switch
+### Each option has the ability to set a toggle switch
 
 Every `option` can have an optional `toggle` to set if chosen.
 
