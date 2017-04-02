@@ -33,6 +33,19 @@ Unless this is the end `chapter`, a `chapter` must have at least one `option`.
 
 Every `option` has an `alignment` and a `weight` for it's impact of effect.
 
+### Each option has the ability to set a `toggle` switch
+
+Every `option` can have an optional `toggle` to set if chosen.
+
+### Each option has the ability to be conditionally shown
+
+Every `option` can have a conditional` block that sets rules for display
+
+**The Rules**
+
+* `alignment` equals current `player alignment`
+* `contains` matches one or more `toggle`, all that are referenced must matched
+
 ### Each option has the ability to set which chapter is next
 
 Every `option` has a route to the next `chapter`. When you choose this `option`, it sends you to a next `chapter`, and will continue to do so, until the player lands on `chapter` that has no `option` list.
