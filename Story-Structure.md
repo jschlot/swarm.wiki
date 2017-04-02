@@ -1,6 +1,6 @@
-## Story Structure
+# Story Structure
 
-### Stories contains metadata
+## Stories contains metadata
 
 Story metadata includes:
 
@@ -9,23 +9,23 @@ Story metadata includes:
 * `description` - shows up under the title on the `episode selection screen`
 
 
-### Stories are structured as an array of episodes
+## Stories are structured as an array of episodes
 
 Every `story` is installed inside of the `stories` folder in `index.js` that contains some story `metadata`, as well as an `episode` list, which are references to individual `episode` files contained in the same directory. Every `episode` has a `start` chapter.
 
-### Each episode has a chapter dictionary
+## Each episode has a chapter set
 
-Every `episode` has a file that contains a `chapter` dictionary.  
+Every `episode` has a file that contains a `chapter` set. Each set lives in it's own file, for readability.  
 
-### Each chapter has a body of text and at least one option
+## Each chapter has a body of text and at least one option
 
 Every `chapter` has metadata, a `body` of text and an `option` array.
 
-**Body**
+### Body
 
 The text `body` is forked by either matching a player's `player alignment`, or displaying `default`.
 
-**Option Array**
+### Option Array
 
 Unless this is the end `chapter`, a `chapter` must have at least one `option`. 
 
@@ -41,7 +41,7 @@ Every `option` can have an optional `toggle` to set if chosen.
 
 Every `option` can have a conditional` block that sets rules for display
 
-**The Rules**
+### The Rules
 
 * `alignment` equals current `player alignment`
 * `contains` matches one or more `toggle`, all that are referenced must matched
